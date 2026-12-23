@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">ValueTrack</string>
+    <string name="app_subtitle">Track. Measure. Understand.</string>
+    <string name="brand_wordmark_first">Value</string>
+    <string name="brand_wordmark_second">Track</string>
+    <string name="cat_real_estate">Real Estate</string>
+    <string name="cat_car">Vehicles</string>
+    <string name="cat_gold">Gold</string>
+    <string name="cat_currency">Currency</string>
+    <string name="cat_indicator">Indicators</string>
+    <string name="cat_other">Other</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_analytics">Analytics</string>
+    <string name="nav_add_price">Add Price</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+    <string name="cta_add_price">Record New Price +</string>
+    <string name="section_history">Historical Price Records</string>
+    <string name="action_view_all">View All</string>
+    <string name="stat_latest">Latest</string>
+    <string name="stat_average">Average</string>
+    <string name="stat_min">Minimum</string>
+    <string name="stat_max">Maximum</string>
+    <string name="vs_period_start">vs. period start</string>
+    <string name="legend_price">Price</string>
+    <string name="cd_notifications">Notifications</string>
+    <string name="cd_profile">Profile &amp; storage status</string>
+    <string name="cd_add_asset">Add new asset</string>
+    <string name="cd_edit">Edit</string>
+    <string name="cd_delete">Delete</string>
+    <string name="cd_more_options">More options</string>
+</resources>

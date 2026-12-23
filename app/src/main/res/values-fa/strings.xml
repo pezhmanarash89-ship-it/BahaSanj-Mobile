@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">بهاسنج</string>
+    <string name="app_subtitle">ثبت کن، بسنج، تحلیل کن.</string>
+    <string name="brand_wordmark_first">بها</string>
+    <string name="brand_wordmark_second">سنج</string>
+    <string name="cat_real_estate">املاک</string>
+    <string name="cat_car">خودرو</string>
+    <string name="cat_gold">طلا</string>
+    <string name="cat_currency">ارز</string>
+    <string name="cat_indicator">شاخص‌ها</string>
+    <string name="cat_other">سایر</string>
+    <string name="nav_dashboard">داشبورد</string>
+    <string name="nav_analytics">تحلیل</string>
+    <string name="nav_add_price">ثبت قیمت</string>
+    <string name="nav_history">تاریخچه</string>
+    <string name="nav_settings">تنظیمات</string>
+    <string name="cta_add_price">ثبت قیمت جدید +</string>
+    <string name="section_history">تاریخچه قیمت‌های گذشته</string>
+    <string name="action_view_all">مشاهده همه</string>
+    <string name="stat_latest">آخرین قیمت</string>
+    <string name="stat_average">میانگین</string>
+    <string name="stat_min">کمترین قیمت</string>
+    <string name="stat_max">بیشترین قیمت</string>
+    <string name="vs_period_start">نسبت به ابتدای دوره</string>
+    <string name="legend_price">قیمت</string>
+    <string name="cd_notifications">اعلان‌ها</string>
+    <string name="cd_profile">پروفایل و وضعیت ذخیره‌سازی</string>
+    <string name="cd_add_asset">افزودن دارایی جدید</string>
+    <string name="cd_edit">ویرایش</string>
+    <string name="cd_delete">حذف</string>
+    <string name="cd_more_options">گزینه‌های بیشتر</string>
+</resources>
